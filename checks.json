@@ -1,0 +1,45 @@
+{
+  "result": "8/8 PASS",
+  "checks": [
+    {
+      "name": "1 main.ts authored",
+      "pass": "PASS",
+      "detail": "header + VOIDSLING_X + buildDossier"
+    },
+    {
+      "name": "2 seven single-job modules",
+      "pass": "PASS",
+      "detail": "7 modules, one job each"
+    },
+    {
+      "name": "3 four shots 1280x720 ≤256 KiB",
+      "pass": "PASS",
+      "detail": "01–04, 1280x720, all under the cap"
+    },
+    {
+      "name": "4 cover byte-identical",
+      "pass": "PASS",
+      "detail": "sha256 ee14307eba15"
+    },
+    {
+      "name": "5 one save state",
+      "pass": "PASS",
+      "detail": "WAVE 11 OF 12 EMBERFALL · SCORE 52,680 · BEST 55,230 · RUNS 63"
+    },
+    {
+      "name": "6 ledger = score",
+      "pass": "PASS",
+      "detail": "7 lines = 52,680"
+    },
+    {
+      "name": "7 waves + boss + SHIELD",
+      "pass": "PASS",
+      "detail": "12 waves, PULL>SPIN>DEVOUR, shield 100 / 25/s / 8s cooldown"
+    },
+    {
+      "name": "8 dossier + manifests",
+      "pass": "PASS",
+      "detail": "dossier 613672 bytes, schema makefun/dossier/v1"
+    }
+  ]
+}
